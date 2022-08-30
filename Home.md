@@ -1,1 +1,1 @@
-Welcome to the main-documentation wiki!
+Welcome to the NotNini documentation.
