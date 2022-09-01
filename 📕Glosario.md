@@ -1,5 +1,5 @@
 ## Definidos
-## [Galaxia]()
+## [Galaxia](https://github.com/Not-Nini-Project/main-documentation/wiki/Galaxia)
 ## [Sistema]()
 ## [Mundo]()
 ## [Notnini Point]()
