@@ -6,7 +6,7 @@
 ***
 
 ## Epicas:
-## 🙍‍♂️[User Management](https://github.com/Not-Nini-Project/main-documentation/wiki/UserManagement)
+## 🙍‍♂️[User Management](https://github.com/Not-Nini-Project/main-documentation/wiki/User-Management)
 ## ❓[Trivia](https://github.com/Not-Nini-Project/main-documentation/wiki/Trivia)
 ## 🌌[Galaxy](https://github.com/Not-Nini-Project/main-documentation/wiki/Galaxy)
 ## 💵[Payments](https://github.com/Not-Nini-Project/main-documentation/wiki/Payments)
