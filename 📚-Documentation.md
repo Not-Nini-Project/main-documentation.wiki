@@ -6,10 +6,10 @@
 ***
 
 ## Epicas:
-## 🙍‍♂️[User Management]()
-## ❓[Trivia](www.google.com)
-## 🌌[Galaxy](www.google.com)
-## 💵[Payments]()
-## 🔽[Basics Page]()
-## 🎖[Leaderboard]()
-## 🤖[Game System]()
+## 🙍‍♂️[User Management](https://github.com/Not-Nini-Project/main-documentation/wiki/UserManagement)
+## ❓[Trivia](https://github.com/Not-Nini-Project/main-documentation/wiki/Trivia)
+## 🌌[Galaxy](https://github.com/Not-Nini-Project/main-documentation/wiki/Galaxy)
+## 💵[Payments](https://github.com/Not-Nini-Project/main-documentation/wiki/Payments)
+## 🔽[Basics Page](https://github.com/Not-Nini-Project/main-documentation/wiki/BasicsPage)
+## 🎖[Leaderboard](https://github.com/Not-Nini-Project/main-documentation/wiki/Leaderboard)
+## 🤖[Game System](https://github.com/Not-Nini-Project/main-documentation/wiki/GameSystem)
