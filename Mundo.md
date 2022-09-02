@@ -8,5 +8,7 @@ Ejemplo:
 
 ![Mundo](https://user-images.githubusercontent.com/70977244/187987425-ff75ce3a-3073-4a5d-9a7c-8696dc7638a9.png)
 
-## asdasdasd
-## [[ asdasd | https://github.com/Not-Nini-Project/main-documentation/wiki/mundo-2]]
+## seccion 1
+lorem de tu vieja
+## seccion 2
+l;orem de tu vieja 2
