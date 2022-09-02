@@ -1,3 +1,4 @@
 <h1>asdasdasd</h1>
-
-[hola](https://github.com/Not-Nini-Project/main-documentation/wiki/Trivia)
+<ul>
+<li>[hola](https://github.com/Not-Nini-Project/main-documentation/wiki/Trivia)</li>
+</ul>
