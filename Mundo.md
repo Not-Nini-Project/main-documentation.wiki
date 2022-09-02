@@ -8,5 +8,5 @@ Ejemplo:
 
 ![Mundo](https://user-images.githubusercontent.com/70977244/187987425-ff75ce3a-3073-4a5d-9a7c-8696dc7638a9.png)
 
-## [mundo 2](https://github.com/Not-Nini-Project/main-documentation/wiki/mundo-2)
+## asdasdasd
 ## [[ asdasd | https://github.com/Not-Nini-Project/main-documentation/wiki/mundo-2]]
