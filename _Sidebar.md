@@ -1,3 +1,7 @@
-> # Header
-+ [Galaxia](https://github.com/Not-Nini-Project/main-documentation/wiki/Galaxia)
-+ segunda linea
+> # Wiki
+
+***
+
+* [Galaxia](https://github.com/Not-Nini-Project/main-documentation/wiki/Galaxia)
+    * segunda linea galaxia
+* segunda linea
